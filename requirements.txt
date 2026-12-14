@@ -3,5 +3,5 @@ ansible-core==2.22.*
 ansible-lint==26.11.*
 
 # molecule dependencies
-molecule==26.11.*
+molecule==26.12.*
 molecule-plugins[docker]==26.11.*
